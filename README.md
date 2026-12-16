@@ -52,7 +52,7 @@ The existing reports mention both Elastic Agent and Filebeat. The reproduction p
 ## Repository guide
 
 ```text
-soc-lab-elastic-siem/
+soc-lab/
 ├── README.md          # Setup, exercises, and project overview
 ├── detections/        # KQL examples and proposed detection logic
 ├── incidents/         # Five written investigation reports
