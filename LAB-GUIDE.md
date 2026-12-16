@@ -396,16 +396,16 @@ Add richer process or network telemetry before attempting command-execution, cro
 
 ## 16. Publish to GitHub
 
-Run these commands in **Windows PowerShell**, from your existing checkout:
+Run these commands in **Windows PowerShell**. Replace `C:\path\to\soc-lab` with the actual location of your checkout:
 
 ```powershell
-cd C:\Users\ToniGift\Desktop\soc-lab-elastic-siem
+cd C:\path\to\soc-lab
 git status
 git diff --check
 git diff
 ```
 
-Your local folder name can differ from the GitHub project name, `soc-lab`. After reviewing the intended changes:
+After reviewing the intended changes:
 
 ```powershell
 git add README.md LAB-GUIDE.md incidents detections screenshots
